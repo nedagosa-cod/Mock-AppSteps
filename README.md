@@ -1,4 +1,4 @@
-<h1 align="center">🖥️ SimuBuild</h1>
+<h1 align="center">🖥️ App Steps</h1>
 
 <p align="center">
   <strong>No-code simulator builder for enterprise software training</strong><br/>
@@ -22,14 +22,21 @@
 <!-- 🔽 REPLACE with your actual screenshots 🔽 -->
 
 <p align="center">
-  <img src="./screenshots/editor-view.png" alt="SimuBuild Editor — Node-based simulation flow" width="90%" />
+  <img src="https://github.com/nedagosa-cod/Mock-AppSteps/blob/main/assets/steps1.png?raw=true" width="90%" />
 </p>
 <p align="center"><em>Visual node-based editor — design simulation flows by connecting screens with interactive triggers</em></p>
 
 <br/>
 
 <p align="center">
-  <img src="./screenshots/preview-mode.png" alt="SimuBuild Preview — Running a simulation" width="90%" />
+  <img src="https://github.com/nedagosa-cod/Mock-AppSteps/blob/main/assets/steps2.png?raw=true" width="90%" />
+</p>
+<p align="center"><em>Preview mode — experience the simulation exactly as the end user would</em></p>
+
+<br/>
+
+<p align="center">
+  <img src="https://github.com/nedagosa-cod/Mock-AppSteps/blob/main/assets/steps3.png?raw=true" width="90%" />
 </p>
 <p align="center"><em>Preview mode — experience the simulation exactly as the end user would</em></p>
 
